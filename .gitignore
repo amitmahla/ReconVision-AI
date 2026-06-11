@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+node_modules/
+dist/
+.env
+.env.local
+uploads/*
+!uploads/.gitkeep
+outputs/*
+!outputs/.gitkeep
+models/esrgan/*.pth
+models/cyclegan/*.pth
+.DS_Store
+*.swp
